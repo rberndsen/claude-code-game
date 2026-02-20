@@ -1,0 +1,11 @@
+{
+  "name": "trivia-pursuit-game",
+  "version": "1.0.0",
+  "description": "Seinfeld vs. Mayberry Trivia Pursuit Game",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
